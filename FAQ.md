@@ -11,8 +11,10 @@ repository, resolution will not be reattempted until the update interval of conf
 
 The HDFS connector uses a few dependencies which we sometimes use SNAPSHOT versions of during development of a new release in order to build and test against new features. If you want to build a development version, you may need to build and install these dependencies to your local Maven repository in order to build the connector:
 
-* Kafka - clone https://github.com/apache/kafka/ and build with `./gradlew installAll`
-* Common library for Storage Connectors - clone https://github.com/confluentinc/kafka-connect-storage-common and build with `mvn install`
-* Avro converter - clone https://github.com/confluentinc/schema-registry and build with `mvn install`
- * Depends on common library - clone https://github.com/confluentinc/common and build with `mvn install`
- * Depends on rest-utils library - clone https://github.com/confluentinc/rest-utils and build with `mvn install`
+|Project|Clone|Build with|
+|-|-|-|
+|Kafka|https://github.com/apache/kafka/|`./gradlew installAll`
+|Confluent Common library|https://github.com/confluentinc/common|`mvn install`
+|Confluent Rest-Utils|https://github.com/confluentinc/rest-utils|`mvn install`
+|Avro Converter|https://github.com/confluentinc/schema-registry|`mvn install`
+|Common library for Storage Connectors|https://github.com/confluentinc/kafka-connect-storage-common|`mvn install`
