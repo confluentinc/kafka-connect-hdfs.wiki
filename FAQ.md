@@ -13,7 +13,7 @@ The HDFS connector uses a few dependencies which we sometimes use SNAPSHOT versi
 
 |Project|Clone|Build with|
 |-|-|-|
-|Kafka|https://github.com/apache/kafka/|`./gradlew installAll`
+|Kafka|https://github.com/apache/kafka/|`gradlew installAll`
 |Confluent Common library|https://github.com/confluentinc/common|`mvn clean install`
 |Confluent Rest-Utils|https://github.com/confluentinc/rest-utils|`mvn clean install`
 |Avro Converter|https://github.com/confluentinc/schema-registry|`mvn clean install`
